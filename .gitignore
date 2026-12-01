@@ -1,0 +1,6 @@
+# Compilados
+bin/
+*.class
+
+# Editor
+.vscode/
